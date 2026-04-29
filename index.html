@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Curso Jacinto Taborda</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main>
+        <section class="hero">
+            <div class="container flex">
+
+                <!-- Coluna Esquerda -->
+                <div class="left-column">
+                    <h2>Aprenda culinária profissional com Jacinto Taborda </h2>
+                    
+                    <p class="highlight-phrase">VOCÊ QUER SER A VENGONHA DA COZINHA?</p>
+                    
+                    <p class="subtitle">Chega de comida medíocre. Aprenda técnicas reais com o cachorro cozinheiro e eleve seu nível na cozinha.</p>
+
+                    <div class="benefits">
+                        <p>Mais de 100 receitas</p>
+                        <p>Aulas gravadas</p>
+                        <p>Certificado incluso</p>
+                    </div>
+
+                    <form id="form-inscricao">
+                        <h3>Inscreva-se agora</h3>
+                        
+                        <input type="text" placeholder="Seu nome" required>
+                        <input type="email" placeholder="Seu e-mail" required>
+                        <input type="tel" placeholder="Seu WhatsApp" required>
+                        
+                        <button type="submit">Quero me inscrever</button>
+                    </form>
+                </div>
+
+                <!-- Coluna Direita -->
+                <div class="right-column">
+                    <img class="img" src="cachorro cozinheiro.jpg" class="hero-image">
+                </div>
+
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>2026 - Curso Jacinto Taborda</p>
+    </footer>
+
+    <script>
+        document.getElementById('form-inscricao').addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert('Inscrição realizada com sucesso!');
+        });
+    </script>
+
+</body>
+</html>
